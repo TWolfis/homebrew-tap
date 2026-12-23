@@ -1,6 +1,6 @@
 cask "daily-apod" do
-  version "1.0"
-  sha256 "d3c1156925c518ef2f2951a9b2b340d548ccf86210161b7ee33dd35f1b1f7194"
+  version "1.1"
+  sha256 "8b7947d4eadf92034eb0b6ef0811a44c6c72f9472985a658210603af4daf7d49"
 
   url "https://github.com/TWolfis/Daily-APOD-macOS/releases/download/v#{version}/Daily-APOD-#{version}.zip"
   name "Daily APOD"
